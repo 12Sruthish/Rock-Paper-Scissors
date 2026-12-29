@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f6f7ff">
+    <title>Rock Paper Scissors | Coding Demo</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="page-shell">
+        <header class="topbar">
+            <a class="brand" href="#home" aria-label="Play Lab home">
+                <span class="brand-mark" aria-hidden="true">✦</span>
+                <span>Play<span class="brand-accent">Lab</span></span>
+            </a>
+            <span class="demo-tag"><span class="tag-dot"></span> Coding demo</span>
+        </header>
+
+        <section class="intro" id="home" aria-labelledby="page-title">
+            <p class="eyebrow">A quick game of strategy</p>
+            <h1 id="page-title">Rock, Paper, <span>Scissors!</span></h1>
+            <p class="intro-copy">Pick your move, then see if you can outsmart the computer.</p>
+        </section>
+
+        <section class="game-layout" aria-label="Rock Paper Scissors game">
+            <article class="game-card">
+                <div class="card-heading">
+                    <div>
+                        <p class="eyebrow">Your turn</p>
+                        <h2>Make your move</h2>
+                    </div>
+                    <span class="round-pill" id="round-count">Round 0</span>
+                </div>
+
+                <div class="choices" role="group" aria-label="Choose rock, paper, or scissors">
+                    <button class="choice choice-rock" type="button" data-choice="rock" aria-pressed="false">
+                        <span class="choice-emoji" aria-hidden="true">✊</span>
+                        <span class="choice-name">Rock</span>
+                    </button>
+                    <button class="choice choice-paper" type="button" data-choice="paper" aria-pressed="false">
+                        <span class="choice-emoji" aria-hidden="true">✋</span>
+                        <span class="choice-name">Paper</span>
+                    </button>
+                    <button class="choice choice-scissors" type="button" data-choice="scissors" aria-pressed="false">
+                        <span class="choice-emoji" aria-hidden="true">✌️</span>
+                        <span class="choice-name">Scissors</span>
+                    </button>
+                </div>
+
+                <div class="matchup" aria-label="Last round choices">
+                    <div class="matchup-side">
+                        <span class="matchup-label">You picked</span>
+                        <span class="matchup-pick" id="player-pick">—</span>
+                    </div>
+                    <span class="versus" aria-hidden="true">VS</span>
+                    <div class="matchup-side">
+                        <span class="matchup-label">Computer picked</span>
+                        <span class="matchup-pick" id="computer-pick">—</span>
+                    </div>
+                </div>
+
+                <div class="scoreboard" aria-label="Score">
+                    <div class="score-item">
+                        <span class="score-label">YOU</span>
+                        <span class="score-value" id="player-score">0</span>
+                    </div>
+                    <span class="score-divider" aria-hidden="true">:</span>
+                    <div class="score-item">
+                        <span class="score-label">COMPUTER</span>
+                        <span class="score-value" id="computer-score">0</span>
+                    </div>
+                </div>
+
+                <p class="result-message" id="result" aria-live="polite" aria-atomic="true">Choose a move to get started!</p>
+
+                <div class="game-actions">
+                    <button class="play-button" id="play-button" type="button" disabled>Play your move <span aria-hidden="true">→</span></button>
+                    <button class="reset-button" id="reset-button" type="button">Start over</button>
+                </div>
+            </article>
+
+            <aside class="side-column" aria-label="Game information">
+                <section class="info-card history-card">
+                    <div class="side-heading">
+                        <span class="side-icon" aria-hidden="true">↻</span>
+                        <div>
+                            <p class="eyebrow">Round by round</p>
+                            <h2>Recent plays</h2>
+                        </div>
+                    </div>
+                    <ul class="history-list" id="history-list" aria-live="polite">
+                        <li class="empty-history">Your last few rounds will show up here.</li>
+                    </ul>
+                </section>
+
+                <section class="info-card learn-card">
+                    <div class="side-heading">
+                        <span class="side-icon learn-icon" aria-hidden="true">{ }</span>
+                        <div>
+                            <p class="eyebrow">Behind the game</p>
+                            <h2>Code in action</h2>
+                        </div>
+                    </div>
+                    <ul class="concept-list">
+                        <li><span class="concept-number">01</span><span><strong>Variables</strong> remember each score and choice.</span></li>
+                        <li><span class="concept-number">02</span><span><strong>Conditions</strong> decide who wins the round.</span></li>
+                        <li><span class="concept-number">03</span><span><strong>Loops</strong> add each round to the play history.</span></li>
+                    </ul>
+                    <p class="teaching-note">Can you explain why paper beats rock?</p>
+                </section>
+            </aside>
+        </section>
+
+        <footer class="page-footer">Made for curious minds <span aria-hidden="true">✦</span> Keep playing, keep learning.</footer>
+    </main>
+</body>
+</html>
